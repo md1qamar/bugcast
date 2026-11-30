@@ -8,6 +8,9 @@
 
 Zero cloud uploads. Zero subscriptions. Everything runs on your machine.
 
+> New here? [Keyboard shortcuts and clean exports](docs/shortcuts-and-exports.md) is a one-page
+> cheatsheet for the annotator shortcuts and the `.png`, `.gif` and `.webm` exports.
+
 ---
 
 ## Visual Tour
