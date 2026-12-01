@@ -5,7 +5,7 @@
   "description": "Local-first developer studio combining screen recording, live terminal sync, browser error bridge, GIF export, and local AI bug reporting.",
   "type": "module",
   "bin": {
-    "bugcast": "./bin/cli.js"
+    "bugcast": "bin/cli.js"
   },
   "files": [
     "dist",
