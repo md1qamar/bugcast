@@ -7,11 +7,23 @@
   "bin": {
     "bugcast": "./bin/cli.js"
   },
+  "files": [
+    "dist",
+    "bin",
+    "server",
+    "chrome-extension",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "dev": "node scripts/dev.js",
     "dev:vite": "vite",
     "typecheck": "tsc --noEmit",
     "build": "tsc && vite build",
+    "prepublishOnly": "npm run build",
     "preview": "vite preview",
     "start": "node bin/cli.js",
     "test": "npm run typecheck && node --test test/*.test.mjs"

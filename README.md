@@ -4,6 +4,11 @@
 
 # BugCast Studio v2
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![Local-First](https://img.shields.io/badge/privacy-100%25_local--first-10b981.svg)](#why-developers-actually-use-bugcast)
+[![Zero Cloud](https://img.shields.io/badge/cloud-zero_uploads-6366f1.svg)](#why-developers-actually-use-bugcast)
+[![Node.js >= 18](https://img.shields.io/badge/node-%3E%3D18-339933.svg)](https://nodejs.org/)
+
 **A local-first developer bug studio combining Canvas screen recording, live terminal sync, zero-edit reverse app proxy, auto secret redaction, `cURL`/Playwright repro generation, offline interactive `.html` bundles, GIF export, and AI Fix Prompts.**
 
 Zero cloud uploads. Zero subscriptions. Everything runs on your machine.
@@ -40,9 +45,32 @@ BugCast eliminates the biggest frustrations when capturing and fixing bugs:
 
 ---
 
+## BugCast vs. Loom vs. Jam.dev
+
+| Capability | **BugCast v2** | Loom | Jam.dev |
+| --- | :---: | :---: | :---: |
+| **100% Local / Zero Cloud Upload** | ✅ | ❌ | ❌ |
+| **Auto Secret & PII Redaction (JWT, API Keys, `.env`)** | ✅ | ❌ | ❌ |
+| **Live Terminal `stderr` Sync + Git Context** | ✅ | ❌ | ❌ |
+| **Zero-Edit Reverse App Proxy (`--proxy`)** | ✅ | ❌ | ❌ |
+| **Auto `cURL` & Playwright Repro Generation** | ✅ | ❌ | Partial |
+| **Offline Self-Contained `.html` Bundle & `.gif` Export** | ✅ | ❌ | ❌ |
+| **1-Click AI Fix Prompt + Local Ollama Analysis** | ✅ | ❌ | Cloud AI |
+| **Open Source (MIT) & Free Forever** | ✅ | Paid Tiers | Paid Tiers |
+
+---
+
 ## Quick Start
 
-### Development Mode (Backend WS/API + Vite HMR)
+### Instant Run via `npx`
+
+```bash
+npx bugcast
+# Or wrap your app + dev server with zero-edit browser error capture:
+npx bugcast --proxy http://localhost:5173 -- npm run dev
+```
+
+### Run from Source (Development Mode)
 
 ```bash
 npm install
